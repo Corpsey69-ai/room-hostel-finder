@@ -1,0 +1,21 @@
+html:has(.navbar) {
+  scroll-padding-block-start: 4rem;
+}
+
+@keyframes navbar-enter {
+  from { transform: translateY(-100%); }
+  to { transform: none; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .navbar {
+    animation: navbar-enter 560ms cubic-bezier(0.22, 0.76, 0.24, 1) backwards;
+  }
+}
+
+@media (pointer: coarse) {
+  .navbar {
+    background-color: var(--background);
+    backdrop-filter: none;
+  }
+}

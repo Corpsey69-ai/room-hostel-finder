@@ -1,0 +1,2578 @@
+{
+  "bsw-hassan-colony-skardu": {
+    "name": "Hassan Colony Student Hostel",
+    "city": "Skardu",
+    "cid": "15006118532711670192",
+    "score": 5,
+    "count": 3,
+    "checkedOn": "2026-11-27"
+  },
+  "capital-hostel-branch-1-quetta": {
+    "name": "Capital Hostel, Branch 1",
+    "city": "Quetta",
+    "cid": "5023983334413360166",
+    "score": 1.5,
+    "count": 2,
+    "checkedOn": "2026-11-27"
+  },
+  "capital-hostel-branch-2-quetta": {
+    "name": "Capital Hostel, Branch 2",
+    "city": "Quetta",
+    "cid": "12382876012732980961",
+    "score": 1,
+    "count": 1,
+    "checkedOn": "2026-11-27"
+  },
+  "capital-hostel-branch-3-quetta": {
+    "name": "Capital Hostel, Branch 3",
+    "city": "Quetta",
+    "cid": "1928238543611240536",
+    "score": 5,
+    "count": 3,
+    "checkedOn": "2026-11-27"
+  },
+  "iba-boys-karachi": {
+    "name": "IBA Boys Hostel",
+    "city": "Karachi",
+    "cid": "8412726764944096019",
+    "score": 4.7,
+    "count": 573,
+    "checkedOn": "2026-11-27"
+  },
+  "iba-girls-karachi": {
+    "name": "IBA Girls Hostel",
+    "city": "Karachi",
+    "cid": "9576576137009958668",
+    "score": 4.4,
+    "count": 169,
+    "checkedOn": "2026-11-27"
+  },
+  "imperial-girls-karachi": {
+    "name": "Imperial Girls Hostel",
+    "city": "Karachi",
+    "cid": "15463187370678704400",
+    "score": 4.4,
+    "count": 44,
+    "checkedOn": "2026-11-27"
+  },
+  "khayaban-boys-lahore": {
+    "name": "Khayaban Boys Hostel",
+    "city": "Lahore",
+    "cid": "6457600088515499787",
+    "score": 4.3,
+    "count": 170,
+    "checkedOn": "2026-11-27"
+  },
+  "lahore-hostel-wapda-town": {
+    "name": "Lahore Hostel, Wapda Town",
+    "city": "Lahore",
+    "cid": "6430211907709026587",
+    "score": 4,
+    "count": 490,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-2": {
+    "name": "Horain Girls Hostel 2",
+    "city": "Faisalabad",
+    "cid": "4791473322744293621",
+    "score": 4.9,
+    "count": 12,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-150": {
+    "name": "White Rose Girls Hostel",
+    "city": "Faisalabad",
+    "cid": "6999560389119564045",
+    "score": 4.6,
+    "count": 10,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-162": {
+    "name": "AGHOSH GIRLS HOSTEL",
+    "city": "Faisalabad",
+    "cid": "18119633170306417036",
+    "score": 4.4,
+    "count": 105,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-163": {
+    "name": "Eshaal Girls Hostel",
+    "city": "Lahore",
+    "cid": "1614004662267476330",
+    "score": 3.9,
+    "count": 155,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-167": {
+    "name": "Officer hostel",
+    "city": "Islamabad",
+    "cid": "10396485481618006518",
+    "score": 3.8,
+    "count": 179,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-243": {
+    "name": "Zam zam Girls Hostel",
+    "city": "Lahore",
+    "cid": "7470859125892070356",
+    "score": 3.9,
+    "count": 12,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-247": {
+    "name": "Her Space Hostel",
+    "city": "Karachi",
+    "cid": "10561858649283363191",
+    "score": 3.7,
+    "count": 11,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-339": {
+    "name": "Haya Girls Hostel",
+    "city": "Lahore",
+    "cid": "10002432197592632867",
+    "score": 4.2,
+    "count": 160,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-342": {
+    "name": "Eishaal Girls Hostel",
+    "city": "Islamabad",
+    "cid": "1595446034978461826",
+    "score": 4.5,
+    "count": 104,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-343": {
+    "name": "Musarrat Girls Hostel",
+    "city": "Islamabad",
+    "cid": "2075864325696383032",
+    "score": 4.6,
+    "count": 216,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-344": {
+    "name": "National Boys Hostel",
+    "city": "Islamabad",
+    "cid": "8590677851816749751",
+    "score": 4.9,
+    "count": 20,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-345": {
+    "name": "Pearl Boys Hostel",
+    "city": "Islamabad",
+    "cid": "17645703380615308706",
+    "score": 4.1,
+    "count": 763,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-350": {
+    "name": "Nafees Boys Hostel",
+    "city": "Islamabad",
+    "cid": "5091519159315879540",
+    "score": 4.2,
+    "count": 702,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-351": {
+    "name": "Shani Boys Hostel",
+    "city": "Islamabad",
+    "cid": "12271938328565787095",
+    "score": 4.4,
+    "count": 267,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-352": {
+    "name": "The United Girls Hostel Gulshan block 6",
+    "city": "Karachi",
+    "cid": "10539883066579880163",
+    "score": 3.8,
+    "count": 84,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-353": {
+    "name": "Al-Huda Group of Girls Hostel",
+    "city": "Faisalabad",
+    "cid": "7699250520333810645",
+    "score": 4.5,
+    "count": 13,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-361": {
+    "name": "Afridi Boys Hostel",
+    "city": "Peshawar",
+    "cid": "5260973646111229923",
+    "score": 4.3,
+    "count": 63,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-364": {
+    "name": "Aashiana Girls Hostel",
+    "city": "Lahore",
+    "cid": "17546558295591103958",
+    "score": 4,
+    "count": 20,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-365": {
+    "name": "Noorani Group of Boys Hostels",
+    "city": "Islamabad",
+    "cid": "12219139725311716294",
+    "score": 5,
+    "count": 8,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-371": {
+    "name": "Mariam Hostel",
+    "city": "Karachi",
+    "cid": "5959348412525484820",
+    "score": 4.4,
+    "count": 28,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-378": {
+    "name": "Guardian boys hostel",
+    "city": "Rawalpindi",
+    "cid": "3806934329950955756",
+    "score": 3.9,
+    "count": 197,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-394": {
+    "name": "Al Rasheed Boys Hostel",
+    "city": "Lahore",
+    "cid": "10154293664472812638",
+    "score": 3.8,
+    "count": 343,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-395": {
+    "name": "Downtown Hostel",
+    "city": "Lahore",
+    "cid": "13472230052534097218",
+    "score": 3.9,
+    "count": 136,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-397": {
+    "name": "Lahore Hostel Johar Town",
+    "city": "Lahore",
+    "cid": "1395274761089034682",
+    "score": 4.1,
+    "count": 318,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-398": {
+    "name": "Uptown 86 Executive Residency (Girls only)",
+    "city": "Lahore",
+    "cid": "15162171666573615513",
+    "score": 4.1,
+    "count": 261,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-399": {
+    "name": "Lux inn Boys Hostel",
+    "city": "Lahore",
+    "cid": "13945100327811981925",
+    "score": 4.3,
+    "count": 83,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-403": {
+    "name": "Imperial Hostel Peshawar",
+    "city": "Peshawar",
+    "cid": "9676437121581128538",
+    "score": 4.4,
+    "count": 190,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-407": {
+    "name": "Boys Hostel Multan",
+    "city": "Multan",
+    "cid": "15488926554283236170",
+    "score": 4.8,
+    "count": 240,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-408": {
+    "name": "Al Arooj Girls Hostel",
+    "city": "Multan",
+    "cid": "1198151904775805315",
+    "score": 4.6,
+    "count": 163,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-410": {
+    "name": "White House Hostel",
+    "city": "Multan",
+    "cid": "3457485149038997025",
+    "score": 3.9,
+    "count": 137,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-411": {
+    "name": "Five Star Boys Hostel",
+    "city": "Multan",
+    "cid": "18045322436869665402",
+    "score": 4,
+    "count": 144,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-412": {
+    "name": "Royal Nest Girls Hostel",
+    "city": "Multan",
+    "cid": "16126170684452860469",
+    "score": 4.3,
+    "count": 4,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-414": {
+    "name": "Tuilp Girls Hostel",
+    "city": "Multan",
+    "cid": "4539863462094380667",
+    "score": 4.9,
+    "count": 61,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-419": {
+    "name": "Azan Boys Hostel",
+    "city": "Multan",
+    "cid": "12828029343201026790",
+    "score": 3.9,
+    "count": 18,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-420": {
+    "name": "City Seasons Girls Hostel",
+    "city": "Multan",
+    "cid": "18274244927440729040",
+    "score": 4.4,
+    "count": 10,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-424": {
+    "name": "Huma Imperial Girls Hostel",
+    "city": "Multan",
+    "cid": "11968920457738203744",
+    "score": 4.7,
+    "count": 161,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-426": {
+    "name": "Maskan Girls Hostel",
+    "city": "Multan",
+    "cid": "11681627942634547710",
+    "score": 4,
+    "count": 6,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-427": {
+    "name": "Family Hostel",
+    "city": "Multan",
+    "cid": "1787305494658372659",
+    "score": 5,
+    "count": 1,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-428": {
+    "name": "Prime Girls Hostel",
+    "city": "Multan",
+    "cid": "10871723926082272339",
+    "score": 4,
+    "count": 55,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-429": {
+    "name": "Home Life Girls Hostel",
+    "city": "Multan",
+    "cid": "14458290396363530660",
+    "score": 5,
+    "count": 4,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-430": {
+    "name": "Zilnashd VIP Girls Hostel",
+    "city": "Multan",
+    "cid": "1973456643596085018",
+    "score": 4.3,
+    "count": 49,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-445": {
+    "name": "Heaven Girls Hostel",
+    "city": "Multan",
+    "cid": "8355477545261843935",
+    "score": 2.3,
+    "count": 14,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-511": {
+    "name": "Imperial Hostel Peshawer",
+    "city": "Peshawar",
+    "cid": "9676437121581128538",
+    "score": 4.4,
+    "count": 190,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-512": {
+    "name": "Khalil Girls Hostel",
+    "city": "Peshawar",
+    "cid": "6660155966740486062",
+    "score": 4.6,
+    "count": 156,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-513": {
+    "name": "AFAQ Hostel",
+    "city": "Peshawar",
+    "cid": "18113178091234391107",
+    "score": 4.5,
+    "count": 44,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-515": {
+    "name": "Haya Girls hostel",
+    "city": "Peshawar",
+    "cid": "9179168478017820337",
+    "score": 4.8,
+    "count": 9,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-516": {
+    "name": "The Comfort Zone hostel",
+    "city": "Peshawar",
+    "cid": "12553641924629522421",
+    "score": 4.2,
+    "count": 9,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-517": {
+    "name": "Zaib Girls Hostel",
+    "city": "Peshawar",
+    "cid": "11849295785264012731",
+    "score": 4.7,
+    "count": 15,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-518": {
+    "name": "Premium Girls Hostel No 2",
+    "city": "Peshawar",
+    "cid": "2720842874147221809",
+    "score": 4.9,
+    "count": 8,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-519": {
+    "name": "Peshawer Girls Hostel",
+    "city": "Peshawar",
+    "cid": "12915315110098906734",
+    "score": 3.8,
+    "count": 41,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-520": {
+    "name": "Azam Girls Hostel",
+    "city": "Peshawar",
+    "cid": "3194287139623924551",
+    "score": 4.7,
+    "count": 13,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-521": {
+    "name": "City Girls Hostel",
+    "city": "Peshawar",
+    "cid": "106572026513463141",
+    "score": 3,
+    "count": 5,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-523": {
+    "name": "Nawaz Hostel",
+    "city": "Peshawar",
+    "cid": "15448119867134765780",
+    "score": 4.8,
+    "count": 11,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-524": {
+    "name": "University Town Girls Peshawer",
+    "city": "Peshawar",
+    "cid": "14894860075181304138",
+    "score": 4,
+    "count": 22,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-525": {
+    "name": "Oriental Girls Hostel Peshawer",
+    "city": "Peshawar",
+    "cid": "12455400369769246515",
+    "score": 5,
+    "count": 1,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-526": {
+    "name": "Benazer Girls Hostel Peshawer",
+    "city": "Peshawar",
+    "cid": "14750329205162056007",
+    "score": 4.4,
+    "count": 55,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-528": {
+    "name": "Vip/MM girls hostel",
+    "city": "Peshawar",
+    "cid": "14729271309698219892",
+    "score": 4,
+    "count": 23,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-532": {
+    "name": "Hafsa Girls Hostel",
+    "city": "Peshawar",
+    "cid": "7802682598324839441",
+    "score": 3,
+    "count": 5,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-534": {
+    "name": "Usman Girls Hostel Peshawer",
+    "city": "Peshawar",
+    "cid": "10439782543445916824",
+    "score": 4.6,
+    "count": 9,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-538": {
+    "name": "Damam Hostel For Boys",
+    "city": "Peshawar",
+    "cid": "7878062891101889667",
+    "score": 3.9,
+    "count": 346,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-539": {
+    "name": "Khan Girls Hostel",
+    "city": "Peshawar",
+    "cid": "10225425164779845828",
+    "score": 4.9,
+    "count": 12,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-540": {
+    "name": "The Leadership Girls Hostel",
+    "city": "Peshawar",
+    "cid": "1762823818322808627",
+    "score": 4.2,
+    "count": 12,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-541": {
+    "name": "Abazai Girls Hostel",
+    "city": "Peshawar",
+    "cid": "15602513603519650457",
+    "score": 3.5,
+    "count": 6,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-542": {
+    "name": "Space Hostel",
+    "city": "Peshawar",
+    "cid": "17576099897742614142",
+    "score": 3.8,
+    "count": 135,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-543": {
+    "name": "Friends Boys Hostel peshawar",
+    "city": "Peshawar",
+    "cid": "9345294832208136450",
+    "score": 4.3,
+    "count": 33,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-544": {
+    "name": "ABDALI Hostel",
+    "city": "Peshawar",
+    "cid": "3650451303390631353",
+    "score": 3.5,
+    "count": 108,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-557": {
+    "name": "Abrar's Accommodation",
+    "city": "Karachi",
+    "cid": "15791814127672929641",
+    "score": 4.9,
+    "count": 252,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-559": {
+    "name": "United Boys Hostel",
+    "city": "Karachi",
+    "cid": "12941371007888038964",
+    "score": 4.4,
+    "count": 204,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-563": {
+    "name": "Hostel Karachi",
+    "city": "Karachi",
+    "cid": "272614645731418667",
+    "score": 4,
+    "count": 20,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-564": {
+    "name": "Thar Boys Hostel",
+    "city": "Karachi",
+    "cid": "7214124293543829992",
+    "score": 4.3,
+    "count": 112,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-565": {
+    "name": "Imperial Girls Hostel",
+    "city": "Karachi",
+    "cid": "15463187370678704400",
+    "score": 4.4,
+    "count": 44,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-566": {
+    "name": "H.Y Boys Hostel",
+    "city": "Karachi",
+    "cid": "9861768631672909666",
+    "score": 4.4,
+    "count": 128,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-567": {
+    "name": "Sir Syed Girls Hostel",
+    "city": "Karachi",
+    "cid": "1425800495489963465",
+    "score": 4.2,
+    "count": 102,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-568": {
+    "name": "Jamal Hostel Boys",
+    "city": "Karachi",
+    "cid": "3221841844456565258",
+    "score": 4,
+    "count": 126,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-569": {
+    "name": "Zainab Girls Hostel",
+    "city": "Karachi",
+    "cid": "1056756242071792943",
+    "score": 4.5,
+    "count": 41,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-571": {
+    "name": "Park Lane Girls hostel",
+    "city": "Karachi",
+    "cid": "17986463675186593623",
+    "score": 3.4,
+    "count": 29,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-572": {
+    "name": "The United Girls Hostel",
+    "city": "Karachi",
+    "cid": "10539883066579880163",
+    "score": 3.8,
+    "count": 84,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-576": {
+    "name": "Nizari Girls Hostel",
+    "city": "Karachi",
+    "cid": "16164126937155192405",
+    "score": 3.6,
+    "count": 7,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-577": {
+    "name": "Aashiyana Residency Hostel",
+    "city": "Karachi",
+    "cid": "3066614588149998622",
+    "score": 4.3,
+    "count": 119,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-578": {
+    "name": "Hamna Girls Hostels",
+    "city": "Karachi",
+    "cid": "16405598893653197827",
+    "score": 4.4,
+    "count": 14,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-579": {
+    "name": "Iffat Girls University Hostel",
+    "city": "Karachi",
+    "cid": "7010422949851185387",
+    "score": 3.8,
+    "count": 104,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-580": {
+    "name": "KU Girls Hostel",
+    "city": "Karachi",
+    "cid": "16934499804949861398",
+    "score": 3.8,
+    "count": 90,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-581": {
+    "name": "EB Girls Hostel",
+    "city": "Karachi",
+    "cid": "6742242548585756179",
+    "score": 4,
+    "count": 5,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-582": {
+    "name": "Lavish Boys Hostel",
+    "city": "Karachi",
+    "cid": "11643686725869172535",
+    "score": 4.5,
+    "count": 81,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-622": {
+    "name": "Punjab Boys Hostel Islamabad",
+    "city": "Islamabad",
+    "cid": "17706296830060271599",
+    "score": 4.7,
+    "count": 41,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-623": {
+    "name": "Islamabad Youth Boys Hostel",
+    "city": "Rawalpindi",
+    "cid": "381161182148985917",
+    "score": 4.2,
+    "count": 104,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-624": {
+    "name": "Hygienic Students Hostel",
+    "city": "Islamabad",
+    "cid": "16864918841842075669",
+    "score": 3.4,
+    "count": 114,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-626": {
+    "name": "Shalimar Group Of Hostels",
+    "city": "Islamabad",
+    "cid": "14237804037089343955",
+    "score": 3.8,
+    "count": 277,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-627": {
+    "name": "Shaheen Girls Hostel islamabad (I-8) ( Hostel in Islamabad)",
+    "city": "Islamabad",
+    "cid": "15740782716436744717",
+    "score": 3.6,
+    "count": 45,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-632": {
+    "name": "Khan Boys Hostel",
+    "city": "Islamabad",
+    "cid": "5322084661505334199",
+    "score": 4,
+    "count": 291,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-634": {
+    "name": "Aroma Boys Hostel",
+    "city": "Islamabad",
+    "cid": "5018464830101963668",
+    "score": 3.2,
+    "count": 144,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-636": {
+    "name": "Student Girls Hostel",
+    "city": "Islamabad",
+    "cid": "15395117120856014946",
+    "score": 3.7,
+    "count": 132,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-640": {
+    "name": "Jamshed Boys Hostel",
+    "city": "Rawalpindi",
+    "cid": "13377591725042619860",
+    "score": 4.4,
+    "count": 489,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-641": {
+    "name": "The Luxurious Boys Hostel Islamabad",
+    "city": "Islamabad",
+    "cid": "5630823476658898215",
+    "score": 3.4,
+    "count": 221,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-642": {
+    "name": "Chaudary Boys Hostel",
+    "city": "Rawalpindi",
+    "cid": "15344870831882347129",
+    "score": 4,
+    "count": 466,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-643": {
+    "name": "BISMAH GIRLS HOSTEL",
+    "city": "Islamabad",
+    "cid": "16045178211688381203",
+    "score": 3.9,
+    "count": 20,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-649": {
+    "name": "Prince Boys Hostel",
+    "city": "Rawalpindi",
+    "cid": "9322415508567085572",
+    "score": 3.6,
+    "count": 108,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-650": {
+    "name": "Falah Girls Hostel",
+    "city": "Islamabad",
+    "cid": "7310012157734114868",
+    "score": 4.1,
+    "count": 20,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-654": {
+    "name": "Karachi Boys Hostel",
+    "city": "Islamabad",
+    "cid": "8505861245902055196",
+    "score": 2.8,
+    "count": 6,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-655": {
+    "name": "Awais Boys Hostel",
+    "city": "Rawalpindi",
+    "cid": "18134928262928647318",
+    "score": 3.6,
+    "count": 120,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-656": {
+    "name": "Royal Blue Boys Hostel Islamabad",
+    "city": "Islamabad",
+    "cid": "12474308545973585265",
+    "score": 4.6,
+    "count": 7,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-657": {
+    "name": "Army Medical College Boys Hostel",
+    "city": "Rawalpindi",
+    "cid": "7521148785058161603",
+    "score": 4.5,
+    "count": 361,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-658": {
+    "name": "Room Rental Boys Hostel",
+    "city": "Rawalpindi",
+    "cid": "9796389466078847241",
+    "score": 4.5,
+    "count": 52,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-659": {
+    "name": "Comfort Zone Girls Hostel",
+    "city": "Islamabad",
+    "cid": "12186699612535438335",
+    "score": 4.6,
+    "count": 5,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-660": {
+    "name": "Ahmed Boys",
+    "city": "Rawalpindi",
+    "cid": "1841750236709338451",
+    "score": 4.1,
+    "count": 104,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-661": {
+    "name": "Ibrahim Hostel & Guest House",
+    "city": "Islamabad",
+    "cid": "2838034258412554037",
+    "score": 4.7,
+    "count": 358,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-662": {
+    "name": "Zam Zam Hostel",
+    "city": "Rawalpindi",
+    "cid": "9305835627231537724",
+    "score": 4,
+    "count": 571,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-663": {
+    "name": "Taaj Girls Hostel",
+    "city": "Islamabad",
+    "cid": "13929385936752149842",
+    "score": 4.2,
+    "count": 111,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-664": {
+    "name": "Al Rafay Boys Hostel",
+    "city": "Rawalpindi",
+    "cid": "5242007228727198745",
+    "score": 3.8,
+    "count": 69,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-666": {
+    "name": "Red Ball Boys hostel",
+    "city": "Rawalpindi",
+    "cid": "16680173183325322520",
+    "score": 4,
+    "count": 58,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-667": {
+    "name": "Manan Boys Hostel",
+    "city": "Rawalpindi",
+    "cid": "14945132332164655213",
+    "score": 4,
+    "count": 85,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-669": {
+    "name": "PK Hostels",
+    "city": "Islamabad",
+    "cid": "8879542690076807600",
+    "score": 3.6,
+    "count": 103,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-674": {
+    "name": "Satellite Girls Hostel",
+    "city": "Rawalpindi",
+    "cid": "534041251732004512",
+    "score": 4.4,
+    "count": 75,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1016": {
+    "name": "Ayesha Women Hostel",
+    "city": "Bahawalpur",
+    "cid": "10209501702479222276",
+    "score": 4.5,
+    "count": 15,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1024": {
+    "name": "Student Safe Zone",
+    "city": "Bahawalpur",
+    "cid": "17753496928285928510",
+    "score": 4.2,
+    "count": 330,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1026": {
+    "name": "Female Teacher Hostel",
+    "city": "Bahawalpur",
+    "cid": "1512051411832888951",
+    "score": 4.3,
+    "count": 68,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1027": {
+    "name": "Student safe zone-Girl's Hostel",
+    "city": "Bahawalpur",
+    "cid": "5951638631091847466",
+    "score": 4.5,
+    "count": 27,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1028": {
+    "name": "City Executive Hostel",
+    "city": "Bahawalpur",
+    "cid": "6883207494131199654",
+    "score": 3.9,
+    "count": 59,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1029": {
+    "name": "Executive Girls Hostel",
+    "city": "Bahawalpur",
+    "cid": "5360627589333168323",
+    "score": 4,
+    "count": 238,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1030": {
+    "name": "Hostel-1",
+    "city": "Bahawalpur",
+    "cid": "8559823861525228176",
+    "score": 4.6,
+    "count": 13,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1031": {
+    "name": "Maryum Girls Hostel Bahawalpur",
+    "city": "Bahawalpur",
+    "cid": "5711755599278778289",
+    "score": 4.1,
+    "count": 31,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1034": {
+    "name": "Iram Girls Hostel",
+    "city": "Bahawalpur",
+    "cid": "15382918854434929535",
+    "score": 4,
+    "count": 21,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1035": {
+    "name": "ARESH GIRLS HOSTEL",
+    "city": "Bahawalpur",
+    "cid": "9461179186196670473",
+    "score": 4.6,
+    "count": 55,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1036": {
+    "name": "Minhas plaza Boys Hostel",
+    "city": "Bahawalpur",
+    "cid": "13935289707545784376",
+    "score": 3.7,
+    "count": 38,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1037": {
+    "name": "Fatima Al Zahra Hall",
+    "city": "Bahawalpur",
+    "cid": "14248363063981741679",
+    "score": 4,
+    "count": 95,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1038": {
+    "name": "Munawar Boys Hostel",
+    "city": "Bahawalpur",
+    "cid": "5547918711087068420",
+    "score": 4.7,
+    "count": 34,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1039": {
+    "name": "Zahoor Palace Hostel",
+    "city": "Bahawalpur",
+    "cid": "14143615768011453368",
+    "score": 4.7,
+    "count": 20,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1040": {
+    "name": "Ahmed Hall",
+    "city": "Bahawalpur",
+    "cid": "4879243630265803732",
+    "score": 4,
+    "count": 131,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1041": {
+    "name": "The Palace Girls Hostel",
+    "city": "Bahawalpur",
+    "cid": "11551751305852563141",
+    "score": 5,
+    "count": 12,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1042": {
+    "name": "PARK View Boys Hostel",
+    "city": "Bahawalpur",
+    "cid": "12532208758861901251",
+    "score": 3.8,
+    "count": 19,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1045": {
+    "name": "Khadija Hall",
+    "city": "Bahawalpur",
+    "cid": "11218586813196117498",
+    "score": 3.8,
+    "count": 126,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1046": {
+    "name": "Al-Hafiz Boys Hostel",
+    "city": "Bahawalpur",
+    "cid": "8496070160275900496",
+    "score": 3.9,
+    "count": 36,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1047": {
+    "name": "Hometown Boy's Hostel",
+    "city": "Bahawalpur",
+    "cid": "16244356823817841421",
+    "score": 3.9,
+    "count": 9,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1048": {
+    "name": "Arbi Boys Hostel",
+    "city": "Bahawalpur",
+    "cid": "15842129552170198841",
+    "score": 4.7,
+    "count": 20,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1050": {
+    "name": "Divine group of girls hostel",
+    "city": "Bahawalpur",
+    "cid": "17454907663560906290",
+    "score": 4.5,
+    "count": 15,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1051": {
+    "name": "Awan Boys Hostel",
+    "city": "Bahawalpur",
+    "cid": "14102530097764044171",
+    "score": 4,
+    "count": 20,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1052": {
+    "name": "Gulshan E Amna Girls Hostel",
+    "city": "Bahawalpur",
+    "cid": "8211358033239148343",
+    "score": 5,
+    "count": 9,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1053": {
+    "name": "VIP Hostel",
+    "city": "Bahawalpur",
+    "cid": "1789007564449312881",
+    "score": 4.8,
+    "count": 10,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1054": {
+    "name": "Sultan Boys Hostel bahawalpur",
+    "city": "Bahawalpur",
+    "cid": "13682997907956011476",
+    "score": 4.7,
+    "count": 29,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1055": {
+    "name": "Rehman Girls Hostel",
+    "city": "Bahawalpur",
+    "cid": "15374196145043169866",
+    "score": 3.7,
+    "count": 15,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1056": {
+    "name": "Al hadi boys hostel",
+    "city": "Bahawalpur",
+    "cid": "3072875454893841517",
+    "score": 3.7,
+    "count": 13,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1129": {
+    "name": "VIP Boys Hostel",
+    "city": "Hyderabad",
+    "cid": "14824877447799449659",
+    "score": 3.7,
+    "count": 16,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1130": {
+    "name": "Readers Boys Hostel",
+    "city": "Hyderabad",
+    "cid": "12589616759476729831",
+    "score": 4.2,
+    "count": 24,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1131": {
+    "name": "Safe Haven Boys Hostel br.2",
+    "city": "Hyderabad",
+    "cid": "3556183887890252557",
+    "score": 4.3,
+    "count": 8,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1133": {
+    "name": "Islamic Girls Hostel",
+    "city": "Hyderabad",
+    "cid": "13498476518419350096",
+    "score": 4.3,
+    "count": 23,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1135": {
+    "name": "Galaxy Boys Hostel",
+    "city": "Hyderabad",
+    "cid": "4667297852939215798",
+    "score": 4.3,
+    "count": 16,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1138": {
+    "name": "Masoodani G Hostel",
+    "city": "Hyderabad",
+    "cid": "2380202016140780432",
+    "score": 4.7,
+    "count": 81,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1139": {
+    "name": "Mahran Executive Girls Hostel",
+    "city": "Hyderabad",
+    "cid": "2167934116181644455",
+    "score": 4,
+    "count": 33,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1140": {
+    "name": "The Globe girls",
+    "city": "Hyderabad",
+    "cid": "16529055391222858681",
+    "score": 4.5,
+    "count": 10,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1141": {
+    "name": "Sisters Girls Hostel",
+    "city": "Hyderabad",
+    "cid": "7604185051864061",
+    "score": 4.6,
+    "count": 9,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1142": {
+    "name": "Mahrose Girls Hostel",
+    "city": "Hyderabad",
+    "cid": "3714224856494262395",
+    "score": 3.6,
+    "count": 12,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1143": {
+    "name": "Khanzada Hostel",
+    "city": "Hyderabad",
+    "cid": "17684001852888620516",
+    "score": 4.2,
+    "count": 49,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1144": {
+    "name": "FATIMA GIRL'S HOSTEL",
+    "city": "Hyderabad",
+    "cid": "5788008696255526055",
+    "score": 4.6,
+    "count": 8,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1146": {
+    "name": "The Sindh Girls Hostel",
+    "city": "Hyderabad",
+    "cid": "9267304483955938464",
+    "score": 5,
+    "count": 1,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1147": {
+    "name": "Samina Girls Hostel",
+    "city": "Hyderabad",
+    "cid": "15153642426448520057",
+    "score": 4.7,
+    "count": 12,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1148": {
+    "name": "Al-Waleed Boys Hostel",
+    "city": "Hyderabad",
+    "cid": "3959783130565809063",
+    "score": 3.8,
+    "count": 61,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1149": {
+    "name": "Indus boys hostel",
+    "city": "Hyderabad",
+    "cid": "11768796838249377377",
+    "score": 3.9,
+    "count": 14,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1150": {
+    "name": "Roost Inn Boys Hostel",
+    "city": "Hyderabad",
+    "cid": "894917330261031398",
+    "score": 3.6,
+    "count": 7,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1151": {
+    "name": "Shah Latif Boys Hostel",
+    "city": "Hyderabad",
+    "cid": "14328333021933012495",
+    "score": 4.2,
+    "count": 41,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1154": {
+    "name": "Seerat-e-Fatima Girls Hostel",
+    "city": "Sargodha",
+    "cid": "8039327997593128612",
+    "score": 4.6,
+    "count": 14,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1155": {
+    "name": "Ayat Girls Hostel",
+    "city": "Sargodha",
+    "cid": "8247342591513056050",
+    "score": 3.6,
+    "count": 49,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1156": {
+    "name": "Maskan Girls Hostel",
+    "city": "Sargodha",
+    "cid": "10968715911049085116",
+    "score": 4.5,
+    "count": 15,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1157": {
+    "name": "Bint-e-Hawwa Girls Hostel",
+    "city": "Sargodha",
+    "cid": "6520790117030698241",
+    "score": 3,
+    "count": 7,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1158": {
+    "name": "Zimal Girls Hostel Sargodha",
+    "city": "Sargodha",
+    "cid": "7661268633314267832",
+    "score": 3.3,
+    "count": 4,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1159": {
+    "name": "The Royal Hostel For Boys",
+    "city": "Sargodha",
+    "cid": "16745687597083275697",
+    "score": 5,
+    "count": 474,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1160": {
+    "name": "A One Hostel",
+    "city": "Sargodha",
+    "cid": "12400868380095178069",
+    "score": 4,
+    "count": 68,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1161": {
+    "name": "Zain Hostel",
+    "city": "Sargodha",
+    "cid": "7506734008053955987",
+    "score": 4.8,
+    "count": 14,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1162": {
+    "name": "Zone Hostel",
+    "city": "Sargodha",
+    "cid": "7865134745484220119",
+    "score": 4.5,
+    "count": 29,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1163": {
+    "name": "Umar Boys Hostel",
+    "city": "Sargodha",
+    "cid": "15710595730999892545",
+    "score": 3.9,
+    "count": 25,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1164": {
+    "name": "Shamim Boys Hostel",
+    "city": "Sargodha",
+    "cid": "1594778682525502856",
+    "score": 3.8,
+    "count": 79,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1165": {
+    "name": "JAMIA Boys Hostel",
+    "city": "Sargodha",
+    "cid": "11023687034937977893",
+    "score": 4.1,
+    "count": 22,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1166": {
+    "name": "AL Fazal Boys",
+    "city": "Sargodha",
+    "cid": "17788299781054435926",
+    "score": 4.4,
+    "count": 37,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1167": {
+    "name": "Khursheed Memorial Hostel",
+    "city": "Sargodha",
+    "cid": "5756712760009534764",
+    "score": 4.1,
+    "count": 39,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1168": {
+    "name": "Jinnah Boys Hostel",
+    "city": "Sargodha",
+    "cid": "4224074885298722964",
+    "score": 3.8,
+    "count": 19,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1169": {
+    "name": "Mushaf Girls Hostel",
+    "city": "Sargodha",
+    "cid": "17129047972826405040",
+    "score": 4.7,
+    "count": 34,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1170": {
+    "name": "Best way boys hostel",
+    "city": "Sargodha",
+    "cid": "18134655721251056954",
+    "score": 4.8,
+    "count": 8,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1173": {
+    "name": "Pakistan group of Boys Hostel",
+    "city": "Sargodha",
+    "cid": "15089728389421831366",
+    "score": 3.6,
+    "count": 19,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1175": {
+    "name": "REHMAN Hostel",
+    "city": "Sargodha",
+    "cid": "2719756359589592921",
+    "score": 2.8,
+    "count": 26,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1177": {
+    "name": "Dar ul Huda Boys Hostel",
+    "city": "Sargodha",
+    "cid": "7177789447949321506",
+    "score": 4.6,
+    "count": 8,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1178": {
+    "name": "Second Home Boys Hostle",
+    "city": "Sargodha",
+    "cid": "9565381373222501116",
+    "score": 4.5,
+    "count": 11,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1179": {
+    "name": "Hadi Boys Hostel",
+    "city": "Sargodha",
+    "cid": "9925278291237373274",
+    "score": 4,
+    "count": 2,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1180": {
+    "name": "The Gate Of Peace Hostel",
+    "city": "Sargodha",
+    "cid": "900473536184602066",
+    "score": 4.6,
+    "count": 15,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1183": {
+    "name": "Nargis Girls Hostel",
+    "city": "Sargodha",
+    "cid": "12562712139795681254",
+    "score": 4.6,
+    "count": 12,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1184": {
+    "name": "Sunny Boys Hostel",
+    "city": "Sargodha",
+    "cid": "15249531900603952559",
+    "score": 4.5,
+    "count": 2,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1185": {
+    "name": "PharmDianz",
+    "city": "Sargodha",
+    "cid": "6916729750899833445",
+    "score": 4.4,
+    "count": 31,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1334": {
+    "name": "Dream Boys Hostel Sukkur",
+    "city": "Sukkur",
+    "cid": "15153944554702548858",
+    "score": 4.5,
+    "count": 75,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1335": {
+    "name": "City Boys Hostel",
+    "city": "Sukkur",
+    "cid": "7005840051408278614",
+    "score": 4.1,
+    "count": 23,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1338": {
+    "name": "Fayaz Boys Hostel",
+    "city": "Sukkur",
+    "cid": "2240873674594885802",
+    "score": 4.3,
+    "count": 14,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1340": {
+    "name": "Dr.Sabiha girls Hostel",
+    "city": "Sukkur",
+    "cid": "14257685245293023828",
+    "score": 4.7,
+    "count": 3,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1341": {
+    "name": "Royal Sindh Hostel",
+    "city": "Sukkur",
+    "cid": "12165101700720005955",
+    "score": 3.9,
+    "count": 17,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1342": {
+    "name": "NAWAB Boys HOSTEL",
+    "city": "Sukkur",
+    "cid": "7016330251627488199",
+    "score": 3.8,
+    "count": 20,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1345": {
+    "name": "The Student Hostel",
+    "city": "Sukkur",
+    "cid": "13559230432583531132",
+    "score": 4.8,
+    "count": 62,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1350": {
+    "name": "Physical Hostel IBA Sukkur",
+    "city": "Sukkur",
+    "cid": "319239604643909073",
+    "score": 4.1,
+    "count": 43,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1354": {
+    "name": "Lareeb bachelor Hostel",
+    "city": "Sukkur",
+    "cid": "10709119130369372607",
+    "score": 5,
+    "count": 4,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1355": {
+    "name": "Youth Boys Hostel Sukkur",
+    "city": "Sukkur",
+    "cid": "12965395894862407855",
+    "score": 4,
+    "count": 7,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1357": {
+    "name": "My home girls hostel Model Town",
+    "city": "Quetta",
+    "cid": "12723165286492908011",
+    "score": 4.3,
+    "count": 56,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1362": {
+    "name": "Fatima Jinnah Hostel for girls",
+    "city": "Quetta",
+    "cid": "7204402019113555476",
+    "score": 4,
+    "count": 87,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1364": {
+    "name": "My Home Boys Hostel",
+    "city": "Quetta",
+    "cid": "16880583705398779911",
+    "score": 3.6,
+    "count": 29,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1368": {
+    "name": "Educational Boys Hostel Quetta",
+    "city": "Quetta",
+    "cid": "7442092289538323255",
+    "score": 4,
+    "count": 47,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1369": {
+    "name": "Sialkot Boys Hostel",
+    "city": "Sialkot",
+    "cid": "12401737528030942449",
+    "score": 3.5,
+    "count": 74,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1371": {
+    "name": "Boys Hostel USKT",
+    "city": "Sialkot",
+    "cid": "10446346510775618906",
+    "score": 4.7,
+    "count": 6,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1372": {
+    "name": "Convent Girls Hostel",
+    "city": "Sialkot",
+    "cid": "4048501668865532322",
+    "score": 4.5,
+    "count": 17,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1373": {
+    "name": "Boys Hostel",
+    "city": "Sialkot",
+    "cid": "6304364707125925826",
+    "score": 4.7,
+    "count": 14,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1374": {
+    "name": "Crown Girls Hostel",
+    "city": "Sialkot",
+    "cid": "4083510908293647748",
+    "score": 3.7,
+    "count": 3,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1375": {
+    "name": "Noor Girls Hostel",
+    "city": "Sialkot",
+    "cid": "13108567129665900744",
+    "score": 4.5,
+    "count": 13,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1378": {
+    "name": "Habib Boys Hostel",
+    "city": "Sialkot",
+    "cid": "11629152418477229008",
+    "score": 4.1,
+    "count": 8,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1380": {
+    "name": "Bismillah Hostel",
+    "city": "Sialkot",
+    "cid": "18431970851080656842",
+    "score": 5,
+    "count": 5,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1381": {
+    "name": "Rafaqat Ghumman House",
+    "city": "Sialkot",
+    "cid": "15381558771531807388",
+    "score": 5,
+    "count": 1,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1383": {
+    "name": "Bilal manzil Hostel",
+    "city": "Sialkot",
+    "cid": "1872222214699899492",
+    "score": 4.4,
+    "count": 9,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1384": {
+    "name": "Kashmiri Hostel",
+    "city": "Sialkot",
+    "cid": "17552160543836623607",
+    "score": 3.6,
+    "count": 7,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1385": {
+    "name": "Zohaib Girls Hostel",
+    "city": "Sialkot",
+    "cid": "9567266802856979311",
+    "score": 2.8,
+    "count": 4,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1386": {
+    "name": "Jawad Ghumman Hostel",
+    "city": "Sialkot",
+    "cid": "4826568458572573711",
+    "score": 4.3,
+    "count": 7,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1387": {
+    "name": "Rana Hostel",
+    "city": "Sialkot",
+    "cid": "16919719462392395253",
+    "score": 4.1,
+    "count": 7,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1388": {
+    "name": "Maqsood palace Boys Hostel",
+    "city": "Sialkot",
+    "cid": "15837608578030362760",
+    "score": 3.7,
+    "count": 3,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1492": {
+    "name": "Jalil Boys Hostel Dera Ghazi Khan",
+    "city": "Dera Ghazi Khan",
+    "cid": "6582719689696018892",
+    "score": 4.9,
+    "count": 64,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1493": {
+    "name": "Shamsi Hostel",
+    "city": "Dera Ghazi Khan",
+    "cid": "2049854257533441902",
+    "score": 5,
+    "count": 1,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1494": {
+    "name": "Syed Boys Hostel",
+    "city": "Dera Ghazi Khan",
+    "cid": "16226537145267383062",
+    "score": 4.3,
+    "count": 38,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1495": {
+    "name": "Binte Fatima Girls Hostle",
+    "city": "Dera Ghazi Khan",
+    "cid": "564712785083240115",
+    "score": 5,
+    "count": 2,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1497": {
+    "name": "Tehzeeb Girls Hostel",
+    "city": "Dera Ghazi Khan",
+    "cid": "3173904864441761350",
+    "score": 4.6,
+    "count": 8,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1498": {
+    "name": "Citi Rest House.D G KHAN",
+    "city": "Dera Ghazi Khan",
+    "cid": "11146161319331932059",
+    "score": 3.8,
+    "count": 112,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1500": {
+    "name": "Bukhari Girls Hoste",
+    "city": "Dera Ghazi Khan",
+    "cid": "10121098018035722854",
+    "score": 4,
+    "count": 26,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1502": {
+    "name": "Hoorain girls hostel",
+    "city": "Dera Ghazi Khan",
+    "cid": "17795462985151736108",
+    "score": 4.8,
+    "count": 5,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1503": {
+    "name": "Anwar-e-Madina Boys Hostel",
+    "city": "Dera Ghazi Khan",
+    "cid": "9367400298840029135",
+    "score": 4.8,
+    "count": 58,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1504": {
+    "name": "neghat hostle",
+    "city": "Dera Ghazi Khan",
+    "cid": "3709744378729737762",
+    "score": 5,
+    "count": 1,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1506": {
+    "name": "Buzdar Boy's Hostel",
+    "city": "Dera Ghazi Khan",
+    "cid": "9949133751344632810",
+    "score": 3,
+    "count": 2,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1507": {
+    "name": "Girls Hostel of Education University",
+    "city": "Dera Ghazi Khan",
+    "cid": "7210734364005045376",
+    "score": 3.1,
+    "count": 17,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1508": {
+    "name": "Royal girls hostal 2",
+    "city": "Dera Ghazi Khan",
+    "cid": "5740541072526674084",
+    "score": 4.5,
+    "count": 2,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1509": {
+    "name": "Hassan Jahangir Hostel",
+    "city": "Dera Ghazi Khan",
+    "cid": "6225345369820985238",
+    "score": 5,
+    "count": 1,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1510": {
+    "name": "Ayesha girls hostel 2",
+    "city": "Dera Ghazi Khan",
+    "cid": "4245830928514119096",
+    "score": 3.7,
+    "count": 7,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1511": {
+    "name": "Ramzan Guest House",
+    "city": "Dera Ghazi Khan",
+    "cid": "1515171166729790178",
+    "score": 3.7,
+    "count": 119,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1512": {
+    "name": "Zainab Girls Hostel",
+    "city": "Dera Ghazi Khan",
+    "cid": "1387856318085262337",
+    "score": 4.2,
+    "count": 5,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1513": {
+    "name": "Khan Boys hostel",
+    "city": "Dera Ghazi Khan",
+    "cid": "14497222673273261104",
+    "score": 4,
+    "count": 2,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1514": {
+    "name": "Ali Hassan Agro Traders And Boys Hostel",
+    "city": "Dera Ghazi Khan",
+    "cid": "18153418688117514375",
+    "score": 4.7,
+    "count": 6,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1524": {
+    "name": "MILLENNIUM GROUP OF GIRLS HOSTELS",
+    "city": "Abbottabad",
+    "cid": "11140166135923935857",
+    "score": 4.3,
+    "count": 63,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1525": {
+    "name": "Regency Lady Hostel",
+    "city": "Abbottabad",
+    "cid": "7583963206817856343",
+    "score": 4.7,
+    "count": 98,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1526": {
+    "name": "Lifestyle Girls Hostel Abbottabad",
+    "city": "Abbottabad",
+    "cid": "10956631734115273432",
+    "score": 4.7,
+    "count": 24,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1528": {
+    "name": "Exotic Girls Hostel",
+    "city": "Abbottabad",
+    "cid": "8595629803548098018",
+    "score": 4.6,
+    "count": 186,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1529": {
+    "name": "Fatima girls hostel Abbottabad",
+    "city": "Abbottabad",
+    "cid": "4421357192392650368",
+    "score": 4.2,
+    "count": 46,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1530": {
+    "name": "Al-jannat Boys Hostel",
+    "city": "Abbottabad",
+    "cid": "6757354085930182608",
+    "score": 4,
+    "count": 46,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1533": {
+    "name": "The Pearl Boys Hostel Abbottabad",
+    "city": "Abbottabad",
+    "cid": "1419005174350456460",
+    "score": 3.5,
+    "count": 8,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1535": {
+    "name": "Brothers Boys Hostel",
+    "city": "Abbottabad",
+    "cid": "7881086638192650080",
+    "score": 4.6,
+    "count": 10,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1536": {
+    "name": "IT BOYS HOSTEL",
+    "city": "Abbottabad",
+    "cid": "660297805084321974",
+    "score": 4.1,
+    "count": 23,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1538": {
+    "name": "Pakistan Boys Hostel",
+    "city": "Abbottabad",
+    "cid": "5601750072797319504",
+    "score": 3.9,
+    "count": 38,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1539": {
+    "name": "Centennial boys hostel",
+    "city": "Abbottabad",
+    "cid": "13588700333820078427",
+    "score": 5,
+    "count": 21,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1540": {
+    "name": "Malik boys Hostel",
+    "city": "Abbottabad",
+    "cid": "6366776439362349626",
+    "score": 3.9,
+    "count": 30,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1542": {
+    "name": "Queen palace girls hostel",
+    "city": "Abbottabad",
+    "cid": "7746225983791560904",
+    "score": 4.8,
+    "count": 15,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1543": {
+    "name": "Millennium Girls Hostels COMSATS Branch",
+    "city": "Abbottabad",
+    "cid": "15648488124534299903",
+    "score": 4.3,
+    "count": 29,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1544": {
+    "name": "Mehreen Girls Hostel",
+    "city": "Abbottabad",
+    "cid": "17832213336543643428",
+    "score": 4.2,
+    "count": 22,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1545": {
+    "name": "Iqra Girls Hostel",
+    "city": "Abbottabad",
+    "cid": "17917343041017735126",
+    "score": 4.4,
+    "count": 34,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1546": {
+    "name": "Millennium Girls Hostel Ilyaasi Branch",
+    "city": "Abbottabad",
+    "cid": "8822433646584868119",
+    "score": 5,
+    "count": 11,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1548": {
+    "name": "ABSN Boys And Girls Hostels",
+    "city": "Abbottabad",
+    "cid": "5966554807200637328",
+    "score": 2.3,
+    "count": 3,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1549": {
+    "name": "DE Girls Hostel",
+    "city": "Abbottabad",
+    "cid": "6782355167085819733",
+    "score": 5,
+    "count": 1,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1602": {
+    "name": "Fatima jinnah Girls Hostel ,Gujranwala",
+    "city": "Gujranwala",
+    "cid": "5315551233549472206",
+    "score": 5,
+    "count": 237,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1604": {
+    "name": "Gift University Boys Hostel",
+    "city": "Gujranwala",
+    "cid": "11549760087916350160",
+    "score": 4.4,
+    "count": 75,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1605": {
+    "name": "The Best Girls Hostel",
+    "city": "Gujranwala",
+    "cid": "1379302643130781920",
+    "score": 4.9,
+    "count": 167,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1607": {
+    "name": "Chenabianz Hostel VIP Campus",
+    "city": "Gujranwala",
+    "cid": "11584511673724505555",
+    "score": 3.8,
+    "count": 32,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1608": {
+    "name": "DIMAH GIRLS HOSTEL",
+    "city": "Gujranwala",
+    "cid": "15216259145971325078",
+    "score": 4.7,
+    "count": 43,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1609": {
+    "name": "Al-Anabia Girls Hostel",
+    "city": "Gujranwala",
+    "cid": "11722143145039558303",
+    "score": 4.4,
+    "count": 16,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1610": {
+    "name": "Sunlit Girls Hostel",
+    "city": "Gujranwala",
+    "cid": "12632110552879740457",
+    "score": 5,
+    "count": 12,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1611": {
+    "name": "Goga Hostel for boys",
+    "city": "Gujranwala",
+    "cid": "18067739717544768486",
+    "score": 3.5,
+    "count": 4,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1612": {
+    "name": "Chaudhary Hostel",
+    "city": "Gujranwala",
+    "cid": "1056021080346324634",
+    "score": 3.6,
+    "count": 47,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1613": {
+    "name": "Punjab Girls Hostel",
+    "city": "Gujranwala",
+    "cid": "14002242261088739417",
+    "score": 5,
+    "count": 3,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1614": {
+    "name": "Ch Saeed Khan Hostel",
+    "city": "Gujranwala",
+    "cid": "9841016289215611745",
+    "score": 3.9,
+    "count": 15,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1617": {
+    "name": "Govt. College Girls Hostel",
+    "city": "Gujranwala",
+    "cid": "1133681168998846881",
+    "score": 3.6,
+    "count": 11,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1618": {
+    "name": "Stay Inn Luxury Girls Hostel",
+    "city": "Gujranwala",
+    "cid": "12018648380987854534",
+    "score": 5,
+    "count": 33,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1619": {
+    "name": "Noor girls hostel",
+    "city": "Gujranwala",
+    "cid": "2770534998735254363",
+    "score": 4.9,
+    "count": 59,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1623": {
+    "name": "Khyber Group Of Hostels",
+    "city": "Mardan",
+    "cid": "13092161772350551296",
+    "score": 4.4,
+    "count": 9,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1624": {
+    "name": "Hussain Hostel",
+    "city": "Mardan",
+    "cid": "12267380204268502793",
+    "score": 4.2,
+    "count": 67,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1625": {
+    "name": "HAMDIL HOSTEL Mardan",
+    "city": "Mardan",
+    "cid": "12152300118511346026",
+    "score": 3.3,
+    "count": 11,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1626": {
+    "name": "AWKUM Boys Hostel 1",
+    "city": "Mardan",
+    "cid": "5065781343728172355",
+    "score": 4.1,
+    "count": 138,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1627": {
+    "name": "The Premium Lodges Mardan",
+    "city": "Mardan",
+    "cid": "14047947984619333704",
+    "score": 4,
+    "count": 15,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1628": {
+    "name": "Mardan boys hostel",
+    "city": "Mardan",
+    "cid": "13954878893948547015",
+    "score": 4.9,
+    "count": 30,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1630": {
+    "name": "New Fatima Jinnah Girls Hostel Mardan",
+    "city": "Mardan",
+    "cid": "9717854348911003546",
+    "score": 4.5,
+    "count": 8,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1631": {
+    "name": "Kashmiry Hostel",
+    "city": "Mardan",
+    "cid": "11266005017724360823",
+    "score": 4.7,
+    "count": 6,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1632": {
+    "name": "University Boys Hostel Mardan",
+    "city": "Mardan",
+    "cid": "6227583601523582635",
+    "score": 3,
+    "count": 1,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1633": {
+    "name": "Aziz Student Hostel",
+    "city": "Mardan",
+    "cid": "18217579016523121559",
+    "score": 3.8,
+    "count": 6,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1634": {
+    "name": "Khattak hostel",
+    "city": "Mardan",
+    "cid": "5072729179058884034",
+    "score": 3.6,
+    "count": 19,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1635": {
+    "name": "Global Girls Hostel",
+    "city": "Mardan",
+    "cid": "11479223841028265327",
+    "score": 5,
+    "count": 3,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1699": {
+    "name": "Leading Boys Hostel",
+    "city": "Muzaffarabad",
+    "cid": "12538753015075295950",
+    "score": 4.4,
+    "count": 28,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1700": {
+    "name": "The Right Boys Hostel Muzaffarabad",
+    "city": "Muzaffarabad",
+    "cid": "9270032720112486627",
+    "score": 4.1,
+    "count": 19,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1701": {
+    "name": "Hashim Girls Hostel",
+    "city": "Muzaffarabad",
+    "cid": "9256755372237049395",
+    "score": 5,
+    "count": 7,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1702": {
+    "name": "Al.Noor Girls Hostel (Regd)",
+    "city": "Muzaffarabad",
+    "cid": "3855030264105787538",
+    "score": 3.7,
+    "count": 16,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1703": {
+    "name": "Ideal Girls Hostel",
+    "city": "Muzaffarabad",
+    "cid": "18267797256703075003",
+    "score": 4.5,
+    "count": 15,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1711": {
+    "name": "Qims Boys Hostel",
+    "city": "Quetta",
+    "cid": "14246518557404720679",
+    "score": 3.8,
+    "count": 58,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1712": {
+    "name": "A1 Girls' Hostel",
+    "city": "Quetta",
+    "cid": "6719172114118758267",
+    "score": 4,
+    "count": 4,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1713": {
+    "name": "Sana Boys Hostel",
+    "city": "Quetta",
+    "cid": "6706017827480808671",
+    "score": 3.5,
+    "count": 8,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1717": {
+    "name": "AL Qalam Boys Hostel quetta",
+    "city": "Quetta",
+    "cid": "7812598539576600738",
+    "score": 3,
+    "count": 1,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1718": {
+    "name": "AL Jannat Boys Hostel",
+    "city": "Quetta",
+    "cid": "2542550654621635862",
+    "score": 5,
+    "count": 4,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1719": {
+    "name": "Capital Hostel (branch 2)",
+    "city": "Quetta",
+    "cid": "12382876012732980961",
+    "score": 1,
+    "count": 1,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1720": {
+    "name": "Takatu boys Hostel",
+    "city": "Quetta",
+    "cid": "12947118533677744188",
+    "score": 4.7,
+    "count": 3,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1721": {
+    "name": "Capital Hostel (Branch 3)",
+    "city": "Quetta",
+    "cid": "1928238543611240536",
+    "score": 5,
+    "count": 3,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1723": {
+    "name": "Pak Boys Hostel",
+    "city": "Quetta",
+    "cid": "3910180566056652975",
+    "score": 4.5,
+    "count": 2,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1724": {
+    "name": "Talaal Boys Hostel",
+    "city": "Quetta",
+    "cid": "4055911513035894099",
+    "score": 4.2,
+    "count": 5,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1725": {
+    "name": "Youth boys hostel",
+    "city": "Quetta",
+    "cid": "6080477327421055335",
+    "score": 4,
+    "count": 11,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1727": {
+    "name": "Hamdard Boys Hostel , Karim Tower",
+    "city": "Quetta",
+    "cid": "8442676673058428837",
+    "score": 4.3,
+    "count": 7,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1729": {
+    "name": "Advocate Shaheed Baz Muhammad hostel",
+    "city": "Quetta",
+    "cid": "1888188524041198554",
+    "score": 5,
+    "count": 2,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1731": {
+    "name": "Mansehra-Balochistan & Punjab hostel",
+    "city": "Quetta",
+    "cid": "13955924482035358642",
+    "score": 3.5,
+    "count": 13,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1732": {
+    "name": "Youth Hostel",
+    "city": "Quetta",
+    "cid": "14296862123560549455",
+    "score": 2.9,
+    "count": 9,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-1733": {
+    "name": "Shaheed Nawab zada Riaz jogazi hostel, Quetta",
+    "city": "Quetta",
+    "cid": "14672046274275026474",
+    "score": 3.8,
+    "count": 4,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-2298": {
+    "name": "Mehar Girls Hostel",
+    "city": "Gujranwala",
+    "cid": "13350411410775807808",
+    "score": 5,
+    "count": 2,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-2303": {
+    "name": "Allied Girls Hostel",
+    "city": "Gujranwala",
+    "cid": "10528605851316552612",
+    "score": 3.6,
+    "count": 5,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-2395": {
+    "name": "Working Women Hostel Gujranwala",
+    "city": "Gujranwala",
+    "cid": "10452131279358903959",
+    "score": 4.2,
+    "count": 30,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-2408": {
+    "name": "Working Women Hostel Sialkot",
+    "city": "Sialkot",
+    "cid": "14131748824739698929",
+    "score": 3.1,
+    "count": 7,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-2506": {
+    "name": "Jadoon Boys Hostel",
+    "city": "Abbottabad",
+    "cid": "9409466839887972480",
+    "score": 4.9,
+    "count": 208,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-2507": {
+    "name": "New Moon Boys Hostel",
+    "city": "Abbottabad",
+    "cid": "7279556033314382277",
+    "score": 4,
+    "count": 117,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-2509": {
+    "name": "Sunrise boys hostel",
+    "city": "Abbottabad",
+    "cid": "6034802053714873936",
+    "score": 4,
+    "count": 5,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-2883": {
+    "name": "MPA HOStel",
+    "city": "Quetta",
+    "cid": "2562519666668544019",
+    "score": 3.9,
+    "count": 317,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-2884": {
+    "name": "Queens Girls Hostel Quetta",
+    "city": "Quetta",
+    "cid": "9460266647690761242",
+    "score": 4.8,
+    "count": 36,
+    "checkedOn": "2026-11-27"
+  },
+  "myhostel-2885": {
+    "name": "Fatima jinnah girls hostle",
+    "city": "Quetta",
+    "cid": "1365495101921298939",
+    "score": 4.1,
+    "count": 36,
+    "checkedOn": "2026-11-27"
+  },
+  "qims-boys-quetta": {
+    "name": "QIMS Boys Hostel",
+    "city": "Quetta",
+    "cid": "14246518557404720679",
+    "score": 3.8,
+    "count": 58,
+    "checkedOn": "2026-11-27"
+  },
+  "shaheen-girls-i82-islamabad": {
+    "name": "Shaheen Girls Hostel, I-8/2",
+    "city": "Islamabad",
+    "cid": "15740782716436744717",
+    "score": 3.6,
+    "count": 45,
+    "checkedOn": "2026-11-27"
+  },
+  "st-girls-gulberg-lahore": {
+    "name": "ST Girls Hostel, Branch 1",
+    "city": "Lahore",
+    "cid": "11535254394972454540",
+    "score": 3.9,
+    "count": 7,
+    "checkedOn": "2026-11-27"
+  },
+  "university-boys-islamabad": {
+    "name": "University Boys Hostel",
+    "city": "Islamabad",
+    "cid": "17895679545400263162",
+    "score": 3.7,
+    "count": 29,
+    "checkedOn": "2026-11-27"
+  }
+}

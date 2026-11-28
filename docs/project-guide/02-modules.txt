@@ -1,0 +1,29 @@
+Room & Hostel Finder | Modules aur unka status
+28 November 2026 ke project code ke mutabiq
+
+Neeche M1 se M10 ke naam docs/CHECKLIST.md ke mutabiq hain. Status current page, form aur API implementation se liya gaya hai. Placeholder ka matlab hai ke route khulta hai aur feature ki description dikhata hai, lekin us kaam ka data save ya process karne wala flow abhi tayyar nahin hai.
+
+Product modules
+M1  Public landing — Kaam karta hai. Home, city/type shortcuts, responsive navbar, side menu, theme aur home motion. Code frontend/app/(public)/page.tsx, home-motion.tsx aur frontend/components/layout mein hai.
+M2  Property search — City search, boys/girls filters, filters clear karna, empty aur unavailable states kaam karte hain. Visitor ke liye price filter, sort menu aur pagination abhi implement nahin hue. Code frontend/features/hostels/load-directory.ts aur backend/city-search.js mein hai.
+M3  Listings aur categories — /properties Pakistani hostels ko category aur shehar ke mutabiq dikhata hai. Record ka model frontend/features/hostels/directory.ts mein aur curated data backend/hostels.json mein hai. Admin category editor placeholder hai.
+M4  Property detail — /properties/[slug] par photo, contacts, source, map, directions, comparison aur reviews kaam karte hain. Owner gallery ka link record par depend karta hai. Detail route frontend/app/(public)/properties/[slug]/page.tsx mein hai.
+M5  Owner dashboard — Owner account aur role-based access kaam karte hain. /owner, /owner/properties, /owner/properties/new, /owner/availability, /owner/performance aur /owner/settings placeholder hain. Folder frontend/app/(owner) hai.
+M6  Seeker dashboard — Account session, dashboard shell aur navigation kaam karte hain. /dashboard, /dashboard/profile, /dashboard/recent aur /dashboard/settings placeholder hain. Favorites aur inquiries ke routes neeche diye gaye hain. Folder frontend/app/(dashboard) hai.
+M7  Booking inquiries — /dashboard/inquiries aur /owner/inquiries placeholder hain. Inquiry banana, accept/reject/cancel karna aur status ki history planned hai. Aaj visitor /contact se seedha hostel ko call ya email karta hai.
+M8  Favorites — /dashboard/favorites placeholder hai. Saved hostels ki permanent list banane ka local API endpoint abhi maujood nahin.
+M9  Admin dashboard — Admin role guard kaam karta hai. /admin, /admin/users, /admin/owners, /admin/properties, /admin/categories, /admin/featured, /admin/inquiries, /admin/reports aur /admin/logs placeholder hain. Folder frontend/app/(admin) hai.
+M10 Internal notifications — Persistent inbox, unread count aur mark-as-read workflow planned hain. UI ka toast component frontend/components/ui/toaster.tsx chhota feedback message dikhane ke liye hai.
+
+Mazeed implemented modules
+- Authentication aur roles — frontend/features/auth, frontend/validations/auth.ts, frontend/lib/auth aur frontend/proxy.ts. Register, login, session, recovery, sign-out aur access checks. Local API backend/server.js mein hai. Optional Supabase clients frontend/lib/db/supabase mein hain.
+- Maps aur comparison — frontend/features/hostels/pakistan-map.tsx aur frontend/app/(public) ke map aur compare folders. MapLibre GL, OpenFreeMap ki vector tiles, Google Maps ka backup aur teen hostels ka comparison.
+- Contact aur information — frontend/app/(public) ke about, services, contact, how-it-works, for-owners, faq, privacy aur terms folders. Public pages mein branch selector aur source/contact links hain.
+- Directory data aur cache — backend/city-search.js bahari directories se listings parhta, duplicates hataata aur SQLite cache sambhalta hai.
+- Photos — backend/listing-photos.json source URL ko reviewed image metadata se jorta hai. frontend/public/hostels mein assets aur frontend/features/hostels/hostel-photo.tsx mein display logic hai.
+- Reviews — frontend/features/hostels/reviews.tsx, review-form.tsx aur frontend/app/api/hostels/[slug]/reviews/route.ts form aur rendering sambhalte hain. backend/server.js validation aur SQLite write karta hai.
+- Google rating import — backend/import-google-ratings.js Maps se score leta hai. backend/google-ratings.js bundled backend/google-ratings.json aur SQLite ke saved scores parhta hai.
+- Shared UI — frontend/components/ui mein form fields, buttons, cards, badges, dialogs, menus aur loading states hain. frontend/components/shared mein logo aur ModulePlaceholder hai. Dashboard shell frontend/components/layout/dashboard/shell.tsx mein hai.
+- Config aur types — frontend/lib/config, frontend/lib/constants, frontend/lib/utils aur frontend/types/database.ts navigation, settings, formatting aur TypeScript types rakhte hain. Local SQLite ki asal tables backend ki JavaScript files banati hain.
+- Startup aur connectivity — start-local.js frontend/backend chalata hai. frontend/next.config.ts forwarded website ka host configure karta hai. frontend/app/api/health/route.ts se frontend ke zariye backend check hota hai.
+- Maintenance scripts — frontend/scripts/check-hostel-photos.mjs thumbnails compare karke milti-julti photos ki jaanch karta hai. frontend/scripts/generate-placeholders.mjs missing scaffold pages banata hai.

@@ -1,0 +1,26 @@
+Room & Hostel Finder | Website ki functionality
+28 November 2026 ke project code ke mutabiq
+
+Hostel dhoondna
+Home page (/) par Islamabad, Karachi, Lahore aur Quetta ke shortcuts aur boys/girls hostel ke links hain. Kisi aur Pakistani shehar ke liye navbar ka search icon kholein, shehar ka naam likhein aur search karein. Misal ke taur par /properties?city=Quetta&category=girls-hostel Quetta ke girls hostels maangta hai. Natayij ka link copy karke doosre ko bhi diya ja sakta hai.
+
+Directory (/properties) shehar aur hostel type ke filters deti hai. Har city search mein zyada se zyada 25 matches dikhte hain. Chhote shehar mein records kam ya zero ho sakte hain. Bina shehar ke directory mein project ki apni aur pehle se mili hui listings aati hain. Tasveer wali listings pehle aati hain.
+
+Ek hostel ki maloomat
+Card se Details kholne par /properties/[slug] aata hai. Slug URL mein hostel ki pehchan hai. Page naam, type, shehar, address, description aur source dikhata hai. Jahan record mein maujood hon, wahan photo, uska credit, operator ki gallery, phone/extension, email aur WhatsApp bhi milte hain. Photo na milne ya load fail hone par page uski kami batata hai.
+
+Map, comparison aur contact
+- /map par shehar chun kar hostels explore karein. Pin maujood ho to hostel ki jagah dikhti hai. Sirf address ho to Google Maps par us address ki search khulti hai. Directions ka link bahar Google Maps kholta hai.
+- /compare par ek waqt mein teen tak hostels ke address, type, Google rating aur contact details saath dekh sakte hain. Details page se ek hostel ko comparison mein pehle se chun kar khola ja sakta hai.
+- /contact par shehar ke group se branch chunein. Uske published contacts se operator ya residential office tak pohanchein. Rent, khali bed aur booking ki tasdeeq operator se hoti hai. Website par payment ya confirmed reservation ka flow maujood nahin hai.
+
+Ratings aur reviews
+Google Maps score ke saath reviews ki tadaad aur usi jagah ka link milta hai. Detail page par check ki tareekh bhi hai. Score pichle import ka hota hai. Jis hostel ke liye match nahin mila, wahan rating unavailable dikhayi jaati hai.
+Visitor hostel page par apna display name, 1 se 5 stars aur comment de sakta hai. Is form ke liye login zaroori nahin. Website apne reviews ki list, count aur average alag dikhati hai. Kuch curated records mein source ke link ke saath published feedback bhi hai.
+
+Account aur access
+/register se seeker ya owner account, /login se sign-in aur account menu se sign-out hota hai. Local mode mein /forgot-password ki request par isi PC ke backend terminal mein 10 minute ka reset code aata hai. /reset-password par code aur naya password diya jata hai. /register/verify optional Supabase email-confirmation flow ka page hai.
+Seeker, owner aur admin ke dashboard alag hain. Role ke mutabiq unka access aur navigation maujood hai. Favorites save karna, booking inquiry bhejna, owner se listing publish karwana aur admin moderation abhi placeholder pages hain.
+
+Navigation aur appearance
+Side menu aur footer se /about, /services, /contact, /how-it-works, /for-owners, /faq, /privacy aur /terms khulte hain. Phone aur desktop layouts, animated navbar, home text/buttons aur city panel par motion, smooth scrolling aur light/dark toggle maujood hain. Dark background #230F08 aur light mode ka primary rang #865D36 hai. Theme preference refresh par yaad rehti hai. Device ki reduced-motion setting bhi support hoti hai.

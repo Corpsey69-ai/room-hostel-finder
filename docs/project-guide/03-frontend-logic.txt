@@ -1,0 +1,30 @@
+Room & Hostel Finder | Frontend ka code kaise kaam karta hai
+28 November 2026 ke project code ke mutabiq
+
+1. URL se page tak
+Frontend Next.js App Router, React aur TypeScript par hai. frontend/app/layout.tsx fonts, metadata, theme provider aur toaster lagata hai. app ke (public), (auth), (dashboard), (owner) aur (admin) folders route groups hain. Inke brackets URL mein nahin aate. Misal ke taur par frontend/app/(public)/properties/[slug]/page.tsx ki URL /properties/khayaban-boys-lahore hai. Public layout navbar aur footer deta hai. Protected layout session aur role check karta hai.
+
+2. Browser aur Next.js server ki zimmedari
+Browser clicks, search dialog, mobile menu, theme toggle, map markers aur review form sambhalta hai. Directory pages aur doosre Server Components Next.js server par Node API se data mangwate hain. frontend/features/hostels/load-directory.ts aur frontend/lib/auth/local-api.ts mein LOCAL_API_URL backend ka pata hai. Default http://127.0.0.1:4000 hai. Mobile par website kholne wale visitor ke phone ko apna backend chalane ki zaroorat nahin hoti.
+
+3. Search input se result card tak
+- frontend/components/layout/city-search.tsx magnifier click par dialog kholta aur city input par focus karta hai. Form GET se /properties par city bhejta hai.
+- Properties page URL ki city aur category loadResults() ko deta hai. City di ho to API ki /api/hostels/search route call hoti hai. City khaali ho to loadDirectory() poori saved directory le kar category filter lagata hai.
+- Loaders no-store fetch karte hain. Is liye nayi request backend tak ja sakti hai, jahan city results ka apna 24 ghante ka cache hai. Ghalat filter, zero matches aur backend band hone par page ke messages alag hote hain.
+- Natayij photo ki maujoodgi ke mutabiq sort hote hain. HostelCard naam, available contacts, Google rating aur details link banata hai. HostelPhoto local asset ko Next Image se render karta hai. Missing ya failed image ki jagah availability message aata hai.
+
+4. Details, map, compare aur contact
+loadHostel(slug) ek record mangwata hai. Ghalat slug ya 404 par not-found page, aur service failure par directory unavailable state milti hai. Record milne par address, source, phone/email, photo aur reviews render hote hain.
+Map page URL ke city, category aur hostel parameters parhta hai. pakistan-map.tsx browser mein MapLibre GL se OpenFreeMap ka naqsha dikhata hai. City ya hostel marker chunne se URL badalta hai. Jis selected hostel ka pin nahin ho, wahan naam aur address se Google Maps embed banta hai. Agar interactive map load na ho sake, Google Maps usi hostel, shehar ya Pakistan ka naqsha dikhata hai.
+Compare page URL mein baar baar aane wale hostel parameters parhta hai, duplicate selections hataata hai aur directory se milne wale pehle teen records dikhata hai. Contact page hostel parameter se branch dhoond kar tel: aur mailto: links banata hai.
+
+5. Review form ka poora frontend rasta
+HostelReviews pehle backend se pehle ke reviews leta hai aur unhi se local average nikalta hai. Google score aur published feedback apne labels ke saath dikhte hain. Naye form ko ek submissionId milta hai.
+Visitor submit kare to ReviewForm browser se apni website ki POST /api/hostels/[slug]/reviews route ko FormData bhejta hai. Handler slug aur Origin check karke fields ko JSON mein Node API tak bhejta hai. Kamyabi par browser success message dikhata hai aur router.refresh() se list dobara mangwata hai. JavaScript ke baghair normal form submit mein handler 303 redirect se isi hostel ke #reviews section par laata hai.
+
+6. Account aur protected pages
+Login/register forms Server Actions ko submit hote hain. frontend/validations/auth.ts ke Zod schemas field errors nikaalte hain. Local mode mein actions.ts backend ka auth endpoint call karta hai. Kamyabi par Next.js rhf_local_session ko HttpOnly cookie mein set karta hai aur user ko munasib page par bhejta hai.
+proxy.ts protected URL par session cookie ka ibtidai check karta hai. Layout guards getSession() se profile aur role verify karte hain. Seeker, owner aur admin ko munasib dashboard milta hai. Supabase credentials ke saath frontend alag chalane par auth actions ki Supabase branch bhi maujood hai.
+
+7. Theme aur motion
+globals.css se cards, text, buttons aur backgrounds ke rang aate hain. next-themes user ki light/dark preference sambhalta hai. theme-toggle.tsx aur app/theme-transition.css manual switch par taqriban 240ms ki fade dete hain. Jahan browser View Transitions support nahin karta wahan CSS color transition istemal hoti hai. Reduced motion on ho to switch foran hota hai. Home ki hover/touch motion aur 3D city panel home-motion.tsx mein, aur navbar ki entry animation navbar.module.css mein hai.

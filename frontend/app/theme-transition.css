@@ -1,0 +1,21 @@
+@media (prefers-reduced-motion: no-preference) {
+  html:active-view-transition-type(theme-switch)::view-transition {
+    pointer-events: none;
+  }
+
+  html:active-view-transition-type(theme-switch)::view-transition-group(root) {
+    animation-duration: 240ms;
+  }
+
+  html:active-view-transition-type(theme-switch)::view-transition-old(root),
+  html:active-view-transition-type(theme-switch)::view-transition-new(root) {
+    animation-timing-function: ease-in-out;
+  }
+
+  /* Short-lived color transitions for browsers without view transitions. */
+  .theme-color-fade :where(body, [class*="bg-"], [class*="text-"], [class*="border"]) {
+    transition-property: color, background-color, border-color, outline-color;
+    transition-duration: 240ms;
+    transition-timing-function: ease-in-out;
+  }
+}

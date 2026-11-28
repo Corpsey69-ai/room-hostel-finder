@@ -1,0 +1,328 @@
+[
+  {
+    "slug": "capital-hostel-branch-2-quetta",
+    "name": "Capital Hostel, Branch 2",
+    "category": "hostel",
+    "city": "Quetta",
+    "country": "Pakistan",
+    "area": "Archer Road",
+    "address": "Archer Road, near Islamia Boys College",
+    "phone": "+92 333 3778682",
+    "email": "vr.thecapitals@gmail.com",
+    "contact": "Capital Hostels and Libraries",
+    "description": "Ask the operator about eligibility, rooms and visits at this branch.",
+    "source": "https://capitalhostelsandlibraries.my.canva.site/",
+    "pin": null
+  },
+  {
+    "slug": "capital-hostel-branch-3-quetta",
+    "name": "Capital Hostel, Branch 3",
+    "category": "hostel",
+    "city": "Quetta",
+    "country": "Pakistan",
+    "area": "Shawaksha Road",
+    "address": "Shawaksha Road, near Mubarak Hotel",
+    "phone": "+92 333 3778682",
+    "email": "vr.thecapitals@gmail.com",
+    "contact": "Capital Hostels and Libraries",
+    "description": "Ask the operator about eligibility, rooms and visits at this branch.",
+    "source": "https://capitalhostelsandlibraries.my.canva.site/",
+    "pin": null
+  },
+  {
+    "slug": "bsw-hassan-colony-skardu",
+    "name": "Hassan Colony Student Hostel",
+    "category": "hostel",
+    "city": "Skardu",
+    "country": "Pakistan",
+    "area": "Hassan Colony",
+    "address": "Hassan Colony, Baltistan",
+    "phone": "+92 343 8957456",
+    "email": "contact@bswfoundation.com",
+    "contact": "Baltoro Social Welfare Foundation",
+    "description": "Student boarding run by the foundation for scholars from the Braldo Valley.",
+    "source": "https://bswfoundation.org/contact/",
+    "pin": null
+  },
+  {
+    "slug": "al-abbas-hostel-skardu",
+    "photo": {
+      "src": "/hostels/al-abbas-hostel-skardu.webp",
+      "alt": "Beds and a study desk in a room at the Al-Abbas Educational Complex hostel in Skardu",
+      "credit": "Al-Abbas Educational Complex",
+      "source": "https://www.alabbaseducationalcomplex.com/hostel"
+    },
+    "name": "Al-Abbas Educational Complex Hostel",
+    "category": "hostel",
+    "city": "Skardu",
+    "country": "Pakistan",
+    "area": "Toqrangah",
+    "address": "Maqpoon Sar, near Chief Court, Toqrangah",
+    "phone": "+92 321 2682885",
+    "email": "info@alabbastrust.org",
+    "contact": "Al-Abbas Educational Complex office",
+    "description": "Residential accommodation for school students, with separate floors for boys and girls. Contact the school about admissions.",
+    "source": "https://www.alabbaseducationalcomplex.com/hostel",
+    "pin": null
+  },
+  {
+    "slug": "qims-boys-quetta",
+    "photo": {
+      "src": "/hostels/qims-boys-quetta.webp",
+      "alt": "Entrance walkway on the QIMS Boys Hostel listing in Quetta",
+      "credit": "MyHostel.pk",
+      "source": "https://myhostel.pk/qims-boys-hostel-1711"
+    },
+    "name": "QIMS Boys Hostel",
+    "category": "boys-hostel",
+    "city": "Quetta",
+    "country": "Pakistan",
+    "area": "Quetta Cantonment",
+    "address": "QIMS, Chiltan Road, Quetta Cantonment",
+    "phone": "+92 81 2822472",
+    "email": "admin@qims.edu.pk",
+    "contact": "QIMS administration (campus enquiries)",
+    "description": "Student residence at the Quetta Institute of Medical Sciences. Contact the institute about eligibility and hostel allotment.",
+    "source": "https://qims.edu.pk/boys-hostel/",
+    "pin": null
+  },
+  {
+    "slug": "qims-girls-quetta",
+    "name": "QIMS Girls Hostel",
+    "category": "girls-hostel",
+    "city": "Quetta",
+    "country": "Pakistan",
+    "area": "Quetta Cantonment",
+    "address": "QIMS, Chiltan Road, Quetta Cantonment",
+    "phone": "+92 81 2822472",
+    "email": "admin@qims.edu.pk",
+    "contact": "QIMS administration (campus enquiries)",
+    "description": "Student residence at the Quetta Institute of Medical Sciences. Contact the institute about eligibility and hostel allotment.",
+    "source": "https://qims.edu.pk/girls-hostel/",
+    "pin": null
+  },
+  {
+    "slug": "capital-hostel-branch-1-quetta",
+    "name": "Capital Hostel, Branch 1",
+    "category": "hostel",
+    "city": "Quetta",
+    "country": "Pakistan",
+    "area": "Gurdath Singh Road",
+    "address": "Gurdath Singh Road, near Peer Gulab Shah Masjid",
+    "phone": "+92 333 3778682",
+    "email": "vr.thecapitals@gmail.com",
+    "contact": "Capital Hostels and Libraries",
+    "description": "Contact the operator about admission and room availability at its Gurdath Singh Road branch.",
+    "source": "https://capitalhostelsandlibraries.my.canva.site/",
+    "pin": null
+  },
+  {
+    "slug": "khayaban-boys-lahore",
+    "photo": {
+      "src": "/hostels/khayaban-boys-lahore.webp",
+      "alt": "Corner building and entrance at Khayaban Boys Hostel",
+      "credit": "LahoreHostel.pk",
+      "source": "https://lahorehostel.pk/"
+    },
+    "publishedReview": {
+      "summary": "Some guests liked the room size and Wi-Fi. Others reported problems with cleanliness and getting their deposit back.",
+      "source": "https://wanderlog.com/place/details/2846858/khayaban-boys-hostel",
+      "publisher": "Wanderlog"
+    },
+    "name": "Khayaban Boys Hostel",
+    "category": "boys-hostel",
+    "city": "Lahore",
+    "country": "Pakistan",
+    "area": "Khayaban-e-Amin",
+    "address": "370, TIP Block, Khayaban-e-Amin, Defence Road",
+    "phone": "+92 301 4350350",
+    "email": "info@lahorehostel.pk",
+    "contact": "Operator enquiries",
+    "description": "The Khayaban-e-Amin branch of LahoreHostel.pk, near Defence Road.",
+    "source": "https://lahorehostel.pk/contact-us/",
+    "pin": null
+  },
+  {
+    "slug": "st-girls-gulberg-lahore",
+    "gallery": "https://stgirlshostel.com/gallery/",
+    "name": "ST Girls Hostel, Branch 1",
+    "category": "girls-hostel",
+    "city": "Lahore",
+    "country": "Pakistan",
+    "area": "Gulberg III",
+    "address": "Opposite Gate 5, Riphah International University, Gulberg III",
+    "phone": "+92 333 5475756",
+    "email": "stenterpriseslahore@gmail.com",
+    "contact": "ST Girls Hostel office",
+    "description": "For female students and working women near Riphah International University.",
+    "source": "https://stgirlshostel.com/contact/",
+    "pin": [
+      31.4895923,
+      74.3399941
+    ]
+  },
+  {
+    "slug": "university-boys-islamabad",
+    "photo": {
+      "src": "/hostels/university-boys-islamabad.webp",
+      "alt": "Study desks and chairs by the window at University Boys Hostel",
+      "credit": "University Boys Hostel",
+      "source": "https://universityboyshostel.pk/"
+    },
+    "publishedReview": {
+      "summary": "In a testimonial published by the hostel, Saad A. says the quiet study areas and Wi-Fi helped during exams.",
+      "source": "https://universityboyshostel.pk/",
+      "publisher": "Hostel website · testimonials"
+    },
+    "name": "University Boys Hostel",
+    "category": "boys-hostel",
+    "city": "Islamabad",
+    "country": "Pakistan",
+    "area": "H-11/4",
+    "address": "Plot 7G, Sector H-11/4",
+    "phone": "+92 333 8972111",
+    "email": "Info@universityboyshostel.pk",
+    "contact": "Hostel enquiries",
+    "description": "The operator lists this boys hostel in Sector H-11/4.",
+    "source": "https://universityboyshostel.pk/contact/",
+    "pin": null
+  },
+  {
+    "slug": "shaheen-girls-i82-islamabad",
+    "photo": {
+      "src": "/hostels/shaheen-girls-i82-islamabad.webp",
+      "alt": "Street entrance to the I-8/2 Shaheen Girls Hostel",
+      "credit": "Shaheen Hostels",
+      "source": "https://shaheenhostels.pk/i-8-2-shaheen-girls-hostel/"
+    },
+    "publishedReview": {
+      "summary": "A parent whose daughter stayed at I-8/2 praised the food, attached bathrooms and helpful management.",
+      "source": "https://houstel.pk/pakistan/islamabad/hostels/shaheen-girls-hostel-islamabad",
+      "publisher": "Houstel.pk · Google reviews"
+    },
+    "name": "Shaheen Girls Hostel, I-8/2",
+    "category": "girls-hostel",
+    "city": "Islamabad",
+    "country": "Pakistan",
+    "area": "I-8/2",
+    "address": "Sector I-8/2, near I-8 Markaz",
+    "phone": "+92 334 8884333",
+    "email": "shaheengroupofhostels@gmail.com",
+    "contact": "Shaheen Group enquiries",
+    "description": "A branch for students and working women in the I-8 area.",
+    "source": "https://shaheenhostels.pk/i-8-2-shaheen-girls-hostel/",
+    "pin": [
+      33.6694352,
+      73.0664387
+    ]
+  },
+  {
+    "slug": "iba-boys-karachi",
+    "photo": {
+      "src": "/hostels/iba-boys-karachi.webp",
+      "alt": "Entrance to the IBA boys residence with its name on the building",
+      "credit": "IBA Karachi",
+      "source": "https://www.iba.edu.pk/student-residences.php"
+    },
+    "publishedReview": {
+      "summary": "Reviewers liked the mess meals and shared study lounge. One student found the bedrooms hot during summer.",
+      "source": "https://www.top-rated.online/cities/Gulshan%2BTown/place/p/3129438/IBA%2BBoys%2BHostel",
+      "publisher": "Top-Rated.Online"
+    },
+    "name": "IBA Boys Hostel",
+    "category": "boys-hostel",
+    "city": "Karachi",
+    "country": "Pakistan",
+    "area": "University of Karachi",
+    "address": "University of Karachi campus, University Road",
+    "phone": "+92 21 38104700",
+    "extension": "2040",
+    "email": "srbukhari@iba.edu.pk",
+    "contact": "Boys hostel warden",
+    "description": "For full-time, regular IBA students from outside Karachi. Ask the warden about allotment.",
+    "source": "https://www.iba.edu.pk/student-residences.php",
+    "pin": null
+  },
+  {
+    "slug": "imperial-girls-karachi",
+    "photo": {
+      "src": "/hostels/imperial-girls-karachi.webp",
+      "alt": "Shared bedroom and sofa at Imperial Girls Hostel in PECHS",
+      "credit": "Imperial Girls Hostel",
+      "source": "https://imperialgirlshostel.com/"
+    },
+    "publishedReview": {
+      "summary": "In feedback published by the hostel, Ayesha K. describes the rooms as quiet enough for studying. Fatima S. mentions breakfast and meeting other guests in the shared spaces.",
+      "source": "https://imperialgirlshostel.com/",
+      "publisher": "Hostel website · testimonials"
+    },
+    "name": "Imperial Girls Hostel",
+    "category": "girls-hostel",
+    "city": "Karachi",
+    "country": "Pakistan",
+    "area": "PECHS",
+    "address": "Plot 254-D, Block 6, PECHS",
+    "phone": "+92 330 2085223",
+    "email": "Imperialgirlshostel@gmail.com",
+    "contact": "Hostel enquiries",
+    "description": "Private and shared accommodation in PECHS for students and working women.",
+    "source": "https://imperialgirlshostel.com/",
+    "pin": null
+  },
+  {
+    "slug": "lahore-hostel-wapda-town",
+    "photo": {
+      "src": "/hostels/lahore-hostel-wapda-town.webp",
+      "alt": "Front gate and balconies at Lahore Hostel in Wapda Town",
+      "credit": "Houstel.pk",
+      "source": "https://houstel.pk/pakistan/lahore/hostels/lahore-hostel-wapda-town-lahore"
+    },
+    "publishedReview": {
+      "summary": "Guests highlighted the service in Google’s review summary. A Tripadvisor review shown on the same listing raised concerns about cleanliness.",
+      "source": "https://www.google.com.pk/travel/hotels/entity/ChkIm4Lv65T1rJ5ZGg0vZy8xMWJ3NW05amd3EAE",
+      "publisher": "Google Hotels"
+    },
+    "name": "Lahore Hostel, Wapda Town",
+    "category": "boys-hostel",
+    "city": "Lahore",
+    "country": "Pakistan",
+    "area": "Wapda Town",
+    "address": "147/H1, opposite Royal Hospital, Wapda Town",
+    "phone": "+92 313 6843886",
+    "email": null,
+    "contact": "Lahore Hostel office",
+    "description": "The boys branch of Lahore Hostel is opposite Royal Hospital.",
+    "source": "https://www.lahorehostel.com/contact-us/",
+    "pin": [
+      31.429899,
+      74.2707684
+    ]
+  },
+  {
+    "slug": "iba-girls-karachi",
+    "photo": {
+      "src": "/hostels/iba-girls-karachi.webp",
+      "alt": "Stone entrance to the girls residence on the IBA campus",
+      "credit": "IBA Karachi",
+      "source": "https://www.iba.edu.pk/student-residences.php"
+    },
+    "publishedReview": {
+      "summary": "Reviewers described a quiet setting. One singled out the garden, gym and computer room.",
+      "source": "https://pk.worldorgs.com/catalog/karachi/hostel/iba-new-girls-hostel",
+      "publisher": "WorldOrgs"
+    },
+    "name": "IBA Girls Hostel",
+    "category": "girls-hostel",
+    "city": "Karachi",
+    "country": "Pakistan",
+    "area": "University of Karachi",
+    "address": "University of Karachi campus, University Road",
+    "phone": "+92 21 38104700",
+    "extension": "1817",
+    "email": "mbutt@iba.edu.pk",
+    "contact": "Girls hostel administration",
+    "description": "For full-time, regular IBA students from outside Karachi. Contact the residential office about eligibility.",
+    "source": "https://www.iba.edu.pk/student-residences.php",
+    "pin": null
+  }
+]

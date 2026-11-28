@@ -1,0 +1,37 @@
+Room & Hostel Finder | Frontend aur backend mil kar kya karte hain
+28 November 2026 ke project code ke mutabiq
+
+Is project ki misaal ek student se samjhein jo Quetta mein girls hostel dhoond raha hai. Website usay jagah, photos, contacts aur reviews dekhne aur hostels compare karne deti hai. Kamra available hai ya nahin aur kiraya kitna hai, woh student hostel se seedha confirm karta hai.
+
+System ka rasta
+  Student ka browser
+    -> Next.js frontend, port 3000 (pages, forms aur browser ko response)
+    -> Node.js backend, port 4000 (validation, directory, accounts aur reviews)
+    -> Local SQLite aur bundled JSON (saved data)
+    -> Zaroorat par external directory, phir isi raaste jawab browser tak
+
+1. Dono servers kaise shuru hote hain?
+Project folder ke CMD mein node start-local.js chalayein. Agar fresh copy ho to pehle frontend folder mein npm ci chalayein. Launcher pehle Node backend start karta hai. Backend database aur tables tayyar karke ready signal deta hai. Phir launcher Next.js dev server ko LOCAL_API_URL aur local auth setting ke saath chalata hai. Browser mein http://127.0.0.1:3000 khulta hai.
+
+2. Student ne Quetta aur Girls hostels chuna
+Browser /properties?city=Quetta&category=girls-hostel kholta hai. Next.js isi shehar aur category ki GET /api/hostels/search request backend ko bhejta hai. Backend pehle saved records dekhta hai. Fresh cache na milne par external directories se data lekar local records update karta hai. Backend JSON deta hai, frontend har record ka card banata hai aur student ko natayij dikhte hain. Zero matches par student spelling ya nearby city badal sakta hai.
+
+3. Student ne ek branch kholi
+Card ka slug detail page mein jata hai. Backend us branch ki detail, available rating aur photo ki maloomat deta hai. Frontend alag request se website ke reviews laata hai. Student pin ya address se jagah dekh sakta hai, teen hostels tak compare kar sakta hai aur published number par call kar sakta hai. Google Maps ka score apni check ki hui tareekh ka snapshot hota hai. Naya visitor review website ki apni average ko badalta hai.
+
+4. Student ne apna review bheja
+Browser apni website par POST /api/hostels/[slug]/reviews karta hai. Frontend ka route form data ko JSON mein badal kar port 4000 ki usi path par bhejta hai. Node validation ke baad review SQLite mein save karta hai aur result terminal mein log karta hai. Kamyab jawab par frontend reviews dobara load karta hai. Doosra visitor bhi page reload karke woh saved review dekh sakta hai.
+
+5. Student ya owner ne login kiya
+Account form ki Server Action backend se password verify karwati hai. Backend session token aur public profile deta hai. Frontend token ko HttpOnly cookie mein rakhta hai. Agli protected request par server cookie se session verify karke role ka dashboard kholta hai. Dashboard ke jin pages par sirf feature description hai, wahan abhi listing publish, booking approve ya favorite save karne ki write maujood nahin hai.
+
+6. Mobile ya forwarded link se kya badalta hai?
+VS Code ke Ports panel mein frontend port 3000 forward karein. Uska poora Forwarded Address copy karke project folder se node start-local.js "YOUR_FORWARDED_ADDRESS" chalayein. Agar purana launcher chal raha ho to pehle use band karein. Browser forwarded HTTPS link kholta hai. Aapke PC par Next.js phir bhi 127.0.0.1:4000 par local API ko call karta hai. Is tarah ek forwarded port se website aur backend dono istemal hote hain. Tunnel ki Private/Public visibility VS Code mein set hoti hai.
+
+Connection khud check karein
+  Local website se backend     http://127.0.0.1:3000/api/health
+  Local backend ka seedha URL  http://127.0.0.1:4000/api/health
+  Forwarded website se check   Apne Forwarded Address ke aakhir mein /api/health lagayein.
+  Kamyab jawab                {"ok":true,"message":"Local API is ready."}
+
+Agar homepage khul raha ho lekin directory unavailable ho, pehle frontend ke /api/health ka jawab aur backend CMD ki request dekhein. Agar local health theek ho aur forwarded link par GitHub sign-in aaye, to yeh private tunnel ka access step hai. Agar dono health checks theek hain lekin ek shehar mein results kam hain, to woh us shehar ke available source records ka masla bhi ho sakta hai.

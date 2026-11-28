@@ -1,0 +1,49 @@
+Room & Hostel Finder | Backend ka code kaise kaam karta hai
+28 November 2026 ke project code ke mutabiq
+
+Server aur storage
+backend/server.js Node.js ke built-in http, crypto aur node:sqlite modules use karta hai. Default listener 127.0.0.1:4000 hai. Database backend/data/accounts.sqlite mein banti hai. RHF_DATA_DIR se directory aur BACKEND_PORT se port badla ja sakta hai. SQLite mein local account, session, cache aur reviews restart ke baad bhi rehte hain. MongoDB ki zaroorat nahin hai.
+
+SQLite tables aur unka kaam
+  accounts        Account ID, naam, unique email, role, phone, salt aur password hash.
+  sessions        Token ka SHA-256 digest, account ID aur expiry.
+  recovery        One-time reset code ka digest, account ID aur expiry.
+  hostel_reviews  Hostel slug, display name, stars, comment, date aur unique submission ID.
+  found_hostels   External listing ka slug aur uski normalized JSON record.
+  city_searches   City/category key, aakhri update aur result slugs.
+  hostel_emails   Listing ki published email ya khaali result aur check ka waqt.
+  google_ratings  Listing slug aur aakhri imported rating ki JSON snapshot.
+
+Request ka jawab
+Node API local Host check karti hai aur Origin header wali browser requests reject karti hai. Website ke forms Next.js ke zariye is tak aate hain. JSON body object honi chahiye aur uski limit 16 KiB hai. reply() JSON ke saath no-store header bhejta hai aur CMD mein waqt, route, HTTP status aur result ka message likhta hai.
+
+Node API ke endpoints (port 4000)
+  GET  /api/health                       API tayyar hone ka jawab.
+  GET  /api/hostels                      Curated aur locally saved listings ki combined directory.
+  GET  /api/hostels/search               city lazmi, category optional. Jawab mein city, hostels aur unavailable.
+  GET  /api/hostels/[slug]               Ek hostel ki detail. Unknown slug par 404.
+  GET  /api/hostels/[slug]/reviews       Sab se naya local review pehle.
+  POST /api/hostels/[slug]/reviews       Valid visitor review save karta hai.
+  POST /api/auth/register                Naya seeker/owner account aur session banata hai.
+  POST /api/auth/login                   Credentials verify karke session banata hai.
+  GET  /api/auth/session                 Bearer token se active account ki public profile deta hai.
+  POST /api/auth/logout                  Diye gaye token ka session khatam karta hai.
+  POST /api/auth/forgot-password         Local reset request process karta hai.
+  POST /api/auth/reset-password          Valid code se naya password set karta hai.
+
+City search ka faisla
+1. cityName() spelling ka format, spaces aur kuch Urdu/English aliases normalize karta hai. Category khaali, boys-hostel ya girls-hostel ho sakti hai.
+2. backend/hostels.json se curated records milte hain. Agar city/category ka SQLite cache 24 ghante se kam purana ho to woh milakar jawab turant tayyar hota hai. Ek hi waqt par ek hi query aaye to requests ek hi lookup share karti hain.
+3. Naye lookup mein MyHostel.pk ke listing pages parse hote hain. Code city/address aur category ko check karta hai, Pakistani contact numbers normalize karta hai aur valid map coordinates parhta hai. Curated aur naye records mila kar 20 se kam hon to OpenAlfa ki Pakistan hostel directory se bhi records lene ki koshish hoti hai.
+4. Slug, naam/address, phone ya qareebi pin ke zariye repeat records hataaye jate hain. Listing records aur successful search cache transaction mein likhe jate hain. City ka final jawab 25 results tak hai. Source band ho to purane cache ya available curated records ke saath unavailable flag mil sakta hai.
+5. Ek MyHostel detail kholne par agar email missing ho to code public owner contact section ko check kar sakta hai. Is check ka result bhi cache hota hai. Photo metadata backend/listing-photos.json se aur Google rating rating store se jorti hai.
+
+Account ki zindagi
+Register par email normalize hoti hai, duplicate email check hota hai aur random salt ke saath scrypt password hash banta hai. Local signup seeker ya owner ke liye hai. Login hash ko timingSafeEqual se check karta hai. Sahi account par random session token milta hai jo 7 din tak valid hota hai. Database mein token ka digest rakha jata hai. Suspended account se login block hota hai.
+Forgot-password par pehchane gaye active account ka code backend CMD mein print hota hai. Reset code 10 minute chalta hai. Valid reset par password hash badalta hai, code consume hota hai aur us account ke purane sessions khatam hote hain.
+
+Review ki write
+API hostel ke maujood hone, submission ID, display name (1–60 characters), integer rating (1–5) aur comment (1–1000 characters) ko validate karti hai. Pehli write par 201, usi ID aur usi data ki retry par 200, aur usi ID mein badle hue data par 409 aata hai. Is se double submit par ek hi review rehta hai.
+
+Google rating ki import
+Project root mein node backend/import-google-ratings.js Quetta chalane se importer Quetta ki listings check karta hai. City hataane se saved directory check hoti hai. Pehle se matched hostel ke liye wahi Google Maps place ID (CID) check hoti hai. Naye match ke liye naam aur shehar ke saath qareebi pin, ya phone aur address ka saboot chahiye. Valid score, review count, CID aur Pakistan ki tareekh SQLite mein save hoti hai. google-ratings.js bundled aur local snapshots mein se listing ke naam/shehar se milne wali sab se nayi tareekh dikhata hai.

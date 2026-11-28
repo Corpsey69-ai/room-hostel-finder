@@ -1,0 +1,57 @@
+@keyframes unfold {
+  from {
+    opacity: 0.65;
+    transform: perspective(900px) translate3d(0, 14px, -24px) rotateX(-12deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes turnIn {
+  from { transform: perspective(1050px) translateZ(-28px) rotateY(-8deg); }
+  to { transform: none; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .headline, .description {
+    transform-origin: left bottom;
+    animation: unfold 620ms var(--ease-out-quint, ease-out) backwards;
+  }
+  .description { animation-delay: 80ms; }
+  .panelEntrance { animation: turnIn 680ms var(--ease-out-quint, ease-out) backwards; }
+  .panel { transition: box-shadow 220ms ease-out, scale 140ms ease-out; }
+
+  .action {
+    transition: transform 170ms var(--ease-out-quint, ease-out), box-shadow 170ms ease-out;
+  }
+  .cityLink > span, .cityLink > svg {
+    transition: transform 170ms var(--ease-out-quint, ease-out);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .action:hover {
+      transform: perspective(650px) translateY(-3px) rotateX(5deg);
+      box-shadow: 0 5px 12px rgb(0 0 0 / 12%);
+    }
+    .panelEntrance:hover .panel { box-shadow: 0 12px 28px -12px rgb(0 0 0 / 30%); }
+    .cityLink:hover > span, .cityLink:hover > svg { transform: translateX(4px); }
+  }
+
+  .action:focus-visible { transform: perspective(650px) translateY(-2px) rotateX(3deg); }
+  .cityLink:focus-visible > svg { transform: translateX(4px); }
+  .action:is(:active, [data-pressed]) {
+    transform: perspective(650px) translateY(1px) rotateX(-3deg) scale(0.98);
+    box-shadow: none;
+    transition-duration: 70ms;
+  }
+  .cityLink:is(:active, [data-pressed]) > span, .cityLink:is(:active, [data-pressed]) > svg {
+    transform: translateX(2px) scale(0.97);
+  }
+  .panel:active, .panel:has(.cityLink[data-pressed]) { scale: 0.99; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel { transform: none !important; }
+}
